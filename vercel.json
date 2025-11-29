@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "app/api/**/*.func": {
+      "maxDuration": 30
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/"
+    }
+  ]
+}
