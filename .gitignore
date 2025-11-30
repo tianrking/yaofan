@@ -30,8 +30,13 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
+# env files
+# .env.local contains sensitive production data, do not commit
+.env.local
+# .env.example contains template, should be committed
+
+# local config
+.claude
 
 # vercel
 .vercel
